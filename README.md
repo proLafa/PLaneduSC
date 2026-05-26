@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# EduControl - Sistema de Gestão Escolar com IA
 
-## Getting Started
+Este é um sistema completo para gerenciamento de alunos, aulas, materiais e avaliações, integrado com a API da Groq para análise inteligente de desempenho.
 
-First, run the development server:
+## 🚀 Como Rodar o Projeto
 
+Para rodar o projeto localmente, siga os passos abaixo:
+
+### 1. Clonar o repositório e instalar as dependências
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# Se você acabou de baixar o código:
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Iniciar o servidor de desenvolvimento
+```bash
+npm run dev
+```
+O aplicativo estará disponível em [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Configurar a API da Groq (Opcional, mas recomendado)
+Para utilizar os recursos de inteligência artificial:
+1. Vá até a aba **Configurações** no menu lateral.
+2. Insira sua **Groq API Key** (você pode obter uma em [console.groq.com](https://console.groq.com/)).
+3. Clique em **Salvar**.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Principais Funcionalidades
 
-## Learn More
+- **Dashboard:** Visão geral da turma, médias e gráficos de desempenho.
+- **Alunos:** Cadastro e importação em massa (CSV/Lista), diferenciação entre Premium e Visitante.
+- **Aulas:** Agenda e controle de cronograma.
+- **Materiais:** Repositório de arquivos e links didáticos.
+- **Avaliações:** Lançamento de notas por trimestre e matéria.
+- **IA Groq:** Geração de insights pedagógicos e análise de tendência dos alunos.
+- **Exportação:** Botão para gerar planilha Excel (XLSX) de todo o controle de alunos.
 
-To learn more about Next.js, take a look at the following resources:
+## 🧰 Tecnologias Utilizadas
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Next.js 15+** (App Router)
+- **Tailwind CSS** (Estilização)
+- **TypeScript** (Segurança de tipos)
+- **Recharts** (Gráficos)
+- **XLSX** (Exportação de planilhas)
+- **Groq SDK** (Integração com IA)
+- **Lucide React** (Ícones)
